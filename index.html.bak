@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="plugins/bootstrap/css/bootstrap.min.css">
+    <link rel="stylesheet" href="plugins/icons/themify-icons/themify-icons.css">
+    <link rel="stylesheet" href="plugins/jqueryui/jquery-ui.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Alata&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="plugins/aos-scroll/aos.css">
+    <link rel="stylesheet" href="css/style.css">
+
+	<!-- Start WOWSlider.com HEAD section --> <!-- add to the <head> of your page -->
+	<link rel="stylesheet" type="text/css" href="engine0/style.css" />
+	<script type="text/javascript" src="engine0/jquery.js"></script>
+	<!-- End WOWSlider.com HEAD section -->
+	<!-- Start WOWSlider.com HEAD section --> <!-- add to the <head> of your page -->
+	<link rel="stylesheet" type="text/css" href="engine0/style.css" />
+	<!--script type="text/javascript" src="engine0/jquery.js"></script-->
+	<!-- End WOWSlider.com HEAD section --></head>
+<body>
+    
+    <div class="farm-top-navbar">
+        <div class="farm-logo">
+            <img src="images/farm_icon.png" alt="">
+        </div>
+        <ul class="farm-nav-links">
+            <li class="farm-link">
+                <a class="active" href="#">
+                    <span>Home</span>
+                </a>
+            </li>
+            <li class="farm-link">
+                <a href="#">
+                    <span>About Us <i class="ti-angle-down"></i></span>
+                </a>
+                <div class="farm-sub-links">
+                    <a href="#"></a>
+                </div>
+            </li>
+            <li class="farm-link">
+                <a href="#">
+                    <span>Farm Projects</span>
+                </a>
+            </li>
+            <li class="farm-link">
+                <a href="#">
+                    <span>F.A.Q</span>
+                </a>
+            </li>
+            <li class="farm-link">
+                <a href="#">
+                    <span>Blog</span>
+                </a>
+            </li>
+            <li class="farm-link">
+                <a href="#">
+                    <span>Contact Us</span>
+                </a>
+            </li>
+            <li class="farm-link">
+                <a href="#">
+                    <span>Sign In</span>
+                </a>
+            </li>
+        </ul>
+        <ul class="farm-nav-icons">
+
+            <li class="farm-link">
+                <a href="#">
+                    <i class="ti-user"></i>
+                </a>
+            </li>
+
+            <li class="farm-link">
+                <a href="#">
+                    <i class="ti-bag"></i>
+                </a>
+            </li>
+
+            <li class="farm-link">
+                <a href="#" class="search">
+                    <i class="ti-search"></i>
+                </a>
+            </li>
+
+            <li class="farm-link">
+                <a href="#">
+                    <i class="ti-menu"></i>
+                </a>
+            </li>
+        </ul>
+    </div>
+    <div class="main-container">
+        
+        <div class="container-fluid">
+            <div class="row">
+                col
+            </div>
+        </div>
+
+    </div>
+
+
+    <script src="plugins/bootstrap/js/bootstrap.min.js"></script>
+    <script src="plugins/jqueryui/jquery-ui.min.js"></script>
+    <script src="plugins/jquery/jquery-3.2.1.min.js"></script>
+    <script src="plugins/aos-scroll/aos.js"></script>
+
+    <script>
+        AOS.init({
+            duration: 1200,
+        })
+    </script>
+</body>
+</html>
+
+<!-- <div class="item" data-aos="zoom-out">6</div>
+
+<div class="item" data-aos="slide-up">7</div>
+
+<div class="item" data-aos="flip-up">8</div>
+<div class="item" data-aos="flip-down">9</div>
+<div class="item" data-aos="flip-right">10</div>
+<div class="item" data-aos="flip-left">11</div>
+<div class="item" data-aos="fade-down">2</div>
+<div class="item" data-aos="fade-right">3</div>
+<div class="item" data-aos="fade-left">4</div> -->
